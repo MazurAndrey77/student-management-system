@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Особистий кабінет</h1><p>Користувач: {{ user.username }}</p><h2>Статистика</h2><p>Середня оцінка: {% if average is None %}Немає оцінок{% else %}{{ average|floatformat:2 }}{% endif %}</p><p>Виконано завдань: {{ done }} з {{ total }}</p><p>Прострочено: {{ overdue }}</p>{% endblock %}
